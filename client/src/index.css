@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --krusty-yellow: #FFD700;
+  --krusty-blue: #00CED1;
+  --krusty-red: #FF6347;
+  --krusty-brown: #8B4513;
+  --ocean-blue: #1E90FF;
+  --bikini-bottom: #006994;
+  --coral: #FF7F50;
+  --seaweed: #2E8B57;
+}
+
+body {
+  font-family: 'Fredoka', 'Comic Neue', sans-serif;
+  background: linear-gradient(135deg, #87CEEB 0%, #4682B4 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--krusty-blue);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--krusty-yellow);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--krusty-red);
+}
+
